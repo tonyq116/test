@@ -11,7 +11,7 @@ function LoginView({ message }) {
       <form action="/api/admin/login" method="post" className="panel">
         <label>
           Username
-          <input name="username" type="text" required defaultValue="admin" />
+          <input name="username" type="text" required defaultValue="raman" />
         </label>
         <label>
           Password
