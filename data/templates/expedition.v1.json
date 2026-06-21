@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "template",
+  "templateId": "expedition",
+  "name": "Expedition Template",
+  "defaults": {
+    "quickNotes": [
+      "Mountain weather and road conditions in Ladakh are unpredictable; route changes may happen for safety.",
+      "High-altitude acclimatization in Leh is mandatory for a safer journey.",
+      "Connectivity is weak in remote regions; carry enough cash for personal spends."
+    ],
+    "thingsToCarry": [
+      {
+        "name": "Heavy windproof or waterproof winter jacket",
+        "description": "Layering is critical because temperature can swing from 20C to below 0C."
+      },
+      {
+        "name": "Thermal innerwear",
+        "description": "Carry at least 2-3 sets for cold nights in Hanle and Pangong."
+      },
+      {
+        "name": "Trekking shoes or riding boots",
+        "description": "Use sturdy, comfortable footwear suitable for rough mountain surfaces."
+      },
+      {
+        "name": "Power bank (10,000mAh+)",
+        "description": "Low temperatures drain mobile batteries quickly."
+      },
+      {
+        "name": "UV sunglasses",
+        "description": "Sun glare is sharp at high-altitude terrain."
+      },
+      {
+        "name": "Personal medicine kit",
+        "description": "Carry painkillers, cold meds, ORS, band-aids, and doctor-advised altitude medicine."
+      }
+    ],
+    "dos": [
+      "Rest fully on arrival day in Leh.",
+      "Drink 3-4 liters of water every day.",
+      "Dress respectfully at monasteries and ask before photographing locals.",
+      "Carry reusable water bottles and dispose waste responsibly."
+    ],
+    "donts": [
+      "Avoid alcohol and smoking during the first 48 hours.",
+      "Do not speed on blind mountain bends.",
+      "Do not overexert in the first two days at altitude.",
+      "Do not litter in ecologically sensitive zones."
+    ],
+    "terms": [
+      {
+        "name": "Operational Flexibility",
+        "description": "Trip plans may be altered for weather, road blocks, or border advisories with traveler safety as priority."
+      },
+      {
+        "name": "Medical Advisory",
+        "description": "Travelers should consult their doctor before travel and disclose relevant medical conditions in advance."
+      },
+      {
+        "name": "Emergency Handling",
+        "description": "Team will coordinate emergency logistics and evacuation support; operational and medical costs are traveler-borne."
+      }
+    ],
+    "inclusions": [],
+    "exclusions": []
+  }
+}
