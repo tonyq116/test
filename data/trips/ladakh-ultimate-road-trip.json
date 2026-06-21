@@ -1,510 +1,486 @@
 {
-    "schemaVersion":  1,
-    "type":  "trip",
-    "templateId":  "expedition",
-    "id":  "trip_ladakh_ultimate_8n9d",
-    "slug":  "ladakh-ultimate-road-trip",
-    "status":  "published",
-    "title":  "8N/9D The Ultimate Ladakh Overland Expedition",
-    "subtitle":  "Explored by Tempo Traveller and Local Bike Journeys",
-    "duration":  {
-                     "nights":  8,
-                     "days":  9
-                 },
-    "location":  {
-                     "country":  "India",
-                     "region":  "Ladakh",
-                     "startCity":  "Leh",
-                     "endCity":  "Leh"
-                 },
-    "contact":  {
-                    "phone":  "+91 91205 04505",
-                    "email":  "peakcoreindia@gmail.com",
-                    "website":  "https://peakcoreindia.com"
-                },
-    "hero":  {
-                 "headline":  "A complete high-altitude circuit across Nubra, Pangong, Hanle, and Tso Moriri.",
-                 "image":  "/media/trips/ladakh-ultimate-road-trip/hero-banner.jpg"
-             },
-    "mediaGallery":  [
-                         "/media/trips/ladakh-ultimate-road-trip/hero-flight.jpg",
-                         "/media/trips/ladakh-ultimate-road-trip/gallery-diskit.jpg",
-                         "/media/trips/ladakh-ultimate-road-trip/gallery-shanti-stupa.jpg",
-                         "/media/trips/ladakh-ultimate-road-trip/gallery-leh-palace.jpg",
-                         "/media/trips/ladakh-ultimate-road-trip/gallery-khardungla.jpg",
-                         "/media/trips/ladakh-ultimate-road-trip/gallery-hunder-camel.jpg",
-                         "/media/trips/ladakh-ultimate-road-trip/gallery-pangong-reflection.jpg",
-                         "/media/trips/ladakh-ultimate-road-trip/gallery-hanle-stars.jpg",
-                         "/media/trips/ladakh-ultimate-road-trip/gallery-tso-moriri.jpg"
-                     ],
-    "highlights":  [
-                       "Leh acclimatization and cultural walk",
-                       "Khardung La mountain pass crossing",
-                       "Nubra Valley and Hunder Sand Dunes",
-                       "Pangong Lake shoreline stay",
-                       "Hanle night sky experience",
-                       "Tso Moriri wetland sanctuary",
-                       "Rezang La War Memorial",
-                       "Chumathang hot springs"
-                   ],
-    "itineraryDays":  [
-                          {
-                              "day":  1,
-                              "title":  "Arrival and Unwinding (Pure Leisure)",
-                              "summary":  "Arrival in Leh and complete rest for acclimatization at high altitude.",
-                              "distanceKm":  0,
-                              "driveTime":  "",
-                              "media":  [
-                                            {
-                                                "src":  "/media/trips/ladakh-ultimate-road-trip/hero-flight.jpg",
-                                                "alt":  "Leh valley welcome view"
-                                            }
-                                        ],
-                              "activities":  [
-                                                 "Rest completely at hotel to adapt to approximately 11,500 ft elevation.",
-                                                 "Stay well hydrated with water, warm fluids, and ginger tea.",
-                                                 "Early dinner and overnight rest."
-                                             ],
-                              "stops":  [
-
-                                        ]
-                          },
-                          {
-                              "day":  2,
-                              "title":  "Gentle Exploration and Acclimatization in Leh",
-                              "summary":  "Light local exploration before the deeper mountain route.",
-                              "distanceKm":  0,
-                              "driveTime":  "",
-                              "media":  [
-                                            {
-                                                "src":  "/media/trips/ladakh-ultimate-road-trip/gallery-shanti-stupa.jpg",
-                                                "alt":  "Shanti Stupa Leh"
-                                            }
-                                        ],
-                              "activities":  [
-                                                 "Visit Shanti Stupa for panoramic valley views.",
-                                                 "Explore historic Leh Palace.",
-                                                 "Walk local market lanes and cafes in Leh."
-                                             ],
-                              "stops":  [
-                                            {
-                                                "name":  "Shanti Stupa",
-                                                "description":  "Sunset viewpoint over Leh valley.",
-                                                "media":  [
-                                                              {
-                                                                  "src":  "/media/trips/ladakh-ultimate-road-trip/gallery-shanti-stupa.jpg",
-                                                                  "alt":  "Shanti Stupa panoramic view"
-                                                              }
-                                                          ]
-                                            },
-                                            {
-                                                "name":  "Leh Palace",
-                                                "description":  "Historic architecture and old-town vantage.",
-                                                "media":  [
-
-                                                          ]
-                                            }
-                                        ]
-                          },
-                          {
-                              "day":  3,
-                              "title":  "Leh to Nubra Valley",
-                              "summary":  "The adventure begins with a high pass crossing and descent into Nubra.",
-                              "distanceKm":  125,
-                              "driveTime":  "5-6 hours",
-                              "media":  [
-                                            {
-                                                "src":  "/media/trips/ladakh-ultimate-road-trip/gallery-khardungla.jpg",
-                                                "alt":  "Road to Nubra via Khardung La"
-                                            }
-                                        ],
-                              "activities":  [
-                                                 "Cross Khardung La and stop briefly for photos.",
-                                                 "Visit Diskit Gompa.",
-                                                 "Explore Hunder Sand Dunes with optional Bactrian camel ride."
-                                             ],
-                              "stops":  [
-                                            {
-                                                "name":  "Khardung La",
-                                                "description":  "Iconic high-altitude pass on the route.",
-                                                "media":  [
-                                                              {
-                                                                  "src":  "/media/trips/ladakh-ultimate-road-trip/gallery-khardungla.jpg",
-                                                                  "alt":  "Khardung La milestone point"
-                                                              }
-                                                          ]
-                                            },
-                                            {
-                                                "name":  "Diskit Gompa",
-                                                "description":  "Cliffside monastery overlooking the valley.",
-                                                "media":  [
-
-                                                          ]
-                                            },
-                                            {
-                                                "name":  "Hunder Sand Dunes",
-                                                "description":  "Desert-like dunes and optional camel ride experience.",
-                                                "media":  [
-
-                                                          ]
-                                            }
-                                        ]
-                          },
-                          {
-                              "day":  4,
-                              "title":  "Deep Exploration of Nubra Valley",
-                              "summary":  "A full day for border region culture and hidden valley landscapes.",
-                              "distanceKm":  0,
-                              "driveTime":  "Flexible local exploration",
-                              "media":  [
-                                            {
-                                                "src":  "/media/trips/ladakh-ultimate-road-trip/gallery-hunder-camel.jpg",
-                                                "alt":  "Nubra valley landscape"
-                                            }
-                                        ],
-                              "activities":  [
-                                                 "Excursion to Turtuk Village depending on local conditions.",
-                                                 "Explore valley streams, villages, and local cafes."
-                                             ],
-                              "stops":  [
-                                            {
-                                                "name":  "Turtuk Village",
-                                                "description":  "Border village with Balti cultural heritage.",
-                                                "media":  [
-                                                              {
-                                                                  "src":  "/media/trips/ladakh-ultimate-road-trip/gallery-diskit.jpg",
-                                                                  "alt":  "Turtuk village view"
-                                                              }
-                                                          ]
-                                            }
-                                        ]
-                          },
-                          {
-                              "day":  5,
-                              "title":  "Nubra Valley to Pangong Lake",
-                              "summary":  "Transition from valley terrain to the dramatic shores of Pangong Tso.",
-                              "distanceKm":  160,
-                              "driveTime":  "6-7 hours",
-                              "media":  [
-                                            {
-                                                "src":  "/media/trips/ladakh-ultimate-road-trip/gallery-pangong-reflection.jpg",
-                                                "alt":  "Pangong Lake shoreline"
-                                            }
-                                        ],
-                              "activities":  [
-                                                 "Drive along rugged Shyok river terrain.",
-                                                 "Arrive at Pangong and observe changing blue tones across the lake.",
-                                                 "Lakeside evening suited for photography and stargazing."
-                                             ],
-                              "stops":  [
-                                            {
-                                                "name":  "Shyok Basin Route",
-                                                "description":  "One of the most scenic drives on the circuit.",
-                                                "media":  [
-
-                                                          ]
-                                            },
-                                            {
-                                                "name":  "Pangong Tso",
-                                                "description":  "Iconic high-altitude lake with vivid color shifts.",
-                                                "media":  [
-
-                                                          ]
-                                            }
-                                        ]
-                          },
-                          {
-                              "day":  6,
-                              "title":  "Pangong Lake to Hanle via Rezang La and Chushul",
-                              "summary":  "Remote Changthang traversal through sensitive border landscapes.",
-                              "distanceKm":  180,
-                              "driveTime":  "7-8 hours",
-                              "media":  [
-                                            {
-                                                "src":  "/media/trips/ladakh-ultimate-road-trip/gallery-hanle-stars.jpg",
-                                                "alt":  "High-altitude road toward Hanle"
-                                            }
-                                        ],
-                              "activities":  [
-                                                 "Visit Rezang La War Memorial.",
-                                                 "Cross Chushul plains and watch for local wildlife.",
-                                                 "Reach Hanle for clear night sky observation."
-                                             ],
-                              "stops":  [
-                                            {
-                                                "name":  "Rezang La War Memorial",
-                                                "description":  "Tribute site for soldiers of the 1962 conflict.",
-                                                "media":  [
-
-                                                          ]
-                                            },
-                                            {
-                                                "name":  "Chushul Plains",
-                                                "description":  "Open high-altitude plains with chances of spotting kiangs.",
-                                                "media":  [
-
-                                                          ]
-                                            }
-                                        ]
-                          },
-                          {
-                              "day":  7,
-                              "title":  "Hanle to Tso Moriri",
-                              "summary":  "From one remote basin to another through wide mountain terrain.",
-                              "distanceKm":  160,
-                              "driveTime":  "6-7 hours",
-                              "media":  [
-                                            {
-                                                "src":  "/media/trips/ladakh-ultimate-road-trip/gallery-tso-moriri.jpg",
-                                                "alt":  "Tso Moriri lake approach"
-                                            }
-                                        ],
-                              "activities":  [
-                                                 "Ride through broad high passes and changing geology.",
-                                                 "Reach Tso Moriri lake and explore Korzok village."
-                                             ],
-                              "stops":  [
-                                            {
-                                                "name":  "Tso Moriri",
-                                                "description":  "Protected wetland and less-crowded high-altitude lake.",
-                                                "media":  [
-
-                                                          ]
-                                            },
-                                            {
-                                                "name":  "Korzok Village",
-                                                "description":  "Historic settlement beside Tso Moriri.",
-                                                "media":  [
-
-                                                          ]
-                                            }
-                                        ]
-                          },
-                          {
-                              "day":  8,
-                              "title":  "Tso Moriri to Leh via Chumathang",
-                              "summary":  "Final long return ride following the Indus corridor back to Leh.",
-                              "distanceKm":  220,
-                              "driveTime":  "7-8 hours",
-                              "media":  [
-                                            {
-                                                "src":  "/media/trips/ladakh-ultimate-road-trip/gallery-leh-palace.jpg",
-                                                "alt":  "Road from Tso Moriri toward Leh"
-                                            }
-                                        ],
-                              "activities":  [
-                                                 "Break at Chumathang hot springs.",
-                                                 "Complete full route loop and return to Leh."
-                                             ],
-                              "stops":  [
-                                            {
-                                                "name":  "Chumathang Hot Springs",
-                                                "description":  "Natural sulfur springs by the riverbanks.",
-                                                "media":  [
-
-                                                          ]
-                                            }
-                                        ]
-                          },
-                          {
-                              "day":  9,
-                              "title":  "Departure from Leh",
-                              "summary":  "Check-out and airport transfer for onward journey.",
-                              "distanceKm":  0,
-                              "driveTime":  "",
-                              "media":  [
-                                            {
-                                                "src":  "/media/trips/ladakh-ultimate-road-trip/hero-banner.jpg",
-                                                "alt":  "Departure day in Leh"
-                                            }
-                                        ],
-                              "activities":  [
-                                                 "Breakfast at hotel.",
-                                                 "Airport drop and trip conclusion."
-                                             ],
-                              "stops":  [
-
-                                        ]
-                          }
-                      ],
-    "staySummary":  [
-                        {
-                            "place":  "Leh",
-                            "nights":  3,
-                            "days":  [
-                                         1,
-                                         2,
-                                         8
-                                     ]
-                        },
-                        {
-                            "place":  "Nubra Valley",
-                            "nights":  2,
-                            "days":  [
-                                         3,
-                                         4
-                                     ]
-                        },
-                        {
-                            "place":  "Pangong Lake",
-                            "nights":  1,
-                            "days":  [
-                                         5
-                                     ]
-                        },
-                        {
-                            "place":  "Hanle",
-                            "nights":  1,
-                            "days":  [
-                                         6
-                                     ]
-                        },
-                        {
-                            "place":  "Tso Moriri",
-                            "nights":  1,
-                            "days":  [
-                                         7
-                                     ]
-                        }
-                    ],
-    "inclusions":  {
-                       "mode":  "append",
-                       "items":  [
-                                     {
-                                         "name":  "Airport Transfers",
-                                         "description":  "Pickup and drop at Leh airport."
-                                     },
-                                     {
-                                         "name":  "Accommodation with Meals",
-                                         "description":  "Stays with daily breakfast and dinner."
-                                     },
-                                     {
-                                         "name":  "Bike Rental and Support",
-                                         "description":  "Standard bike rental on designated days, plus backup vehicle and mechanic."
-                                     },
-                                     {
-                                         "name":  "Permits and Fees",
-                                         "description":  "Inner Line Permits and required environmental fees."
-                                     },
-                                     {
-                                         "name":  "Altitude Safety Backup",
-                                         "description":  "Standard oxygen cylinders in backup vehicle."
-                                     }
-                                 ]
-                   },
-    "exclusions":  {
-                       "mode":  "append",
-                       "items":  [
-                                     {
-                                         "name":  "Flights",
-                                         "description":  "Airfare to and from Leh."
-                                     },
-                                     {
-                                         "name":  "Lunches and Snacks",
-                                         "description":  "Mid-day meals and personal cafe expenses."
-                                     },
-                                     {
-                                         "name":  "Bike Fuel",
-                                         "description":  "Fuel costs are paid by travelers."
-                                     },
-                                     {
-                                         "name":  "Optional Activities and Entry Tickets",
-                                         "description":  "Camel rides, monastery entries, and optional experiences."
-                                     },
-                                     {
-                                         "name":  "Insurance",
-                                         "description":  "Personal travel and medical insurance."
-                                     }
-                                 ]
-                   },
-    "pricing":  {
-                    "currency":  "INR",
-                    "packages":  [
-                                     {
-                                         "name":  "Tempo Traveller Group Tour",
-                                         "pricePerPerson":  30000,
-                                         "description":  "Shared, high-energy group format."
-                                     },
-                                     {
-                                         "name":  "Private SUV (Innova) Tour",
-                                         "pricePerPerson":  35000,
-                                         "description":  "Comfort-led option for families or friends."
-                                     },
-                                     {
-                                         "name":  "Self-Ride Bike Tour",
-                                         "pricePerPerson":  38000,
-                                         "description":  "Bike-focused format (base configuration 5N/6D)."
-                                     }
-                                 ],
-                    "bookingTokenPerPerson":  10000,
-                    "gstPercent":  5
-                },
-    "addOns":  [
-                   {
-                       "name":  "Double-sharing room upgrade",
-                       "price":  2000,
-                       "currency":  "INR",
-                       "unit":  "per_person"
-                   },
-                   {
-                       "name":  "Royal Enfield Himalayan 450 upgrade",
-                       "price":  1000,
-                       "currency":  "INR",
-                       "unit":  "per_day"
-                   }
-               ],
-    "securityDeposit":  {
-                            "amount":  5000,
-                            "currency":  "INR",
-                            "description":  "Refundable bike security deposit; physical damages are chargeable."
-                        },
-    "bookingProcess":  [
-                           "Select departure date and rider or passenger configuration.",
-                           "Pay booking token of INR 10,000 per person.",
-                           "Submit Government ID and valid driving license (for riders).",
-                           "Clear remaining balance at least 15 days before departure."
-                       ],
-    "cancellationPolicy":  [
-                               {
-                                   "window":  "15+ days before departure",
-                                   "refund":  "90% cash refund or 100% credit note"
-                               },
-                               {
-                                   "window":  "7-15 days before departure",
-                                   "refund":  "50% cash refund or 60% credit note"
-                               },
-                               {
-                                   "window":  "Less than 7 days before departure",
-                                   "refund":  "No refund"
-                               }
-                           ],
-    "quickNotes":  {
-                       "mode":  "append",
-                       "items":  [
-                                     "Recommended age bracket for group departures is 16 to 42; private customization can be offered outside this range.",
-                                     "Remote segments may have limited hospital access; emergency response support is logistical."
-                                 ]
-                   },
-    "thingsToCarry":  {
-                          "mode":  "append",
-                          "items":  [
-                                        {
-                                            "name":  "Backpack or duffel (50-60L)",
-                                            "description":  "Soft luggage is preferred over hard suitcases."
-                                        },
-                                        {
-                                            "name":  "Waterproof gloves and woolen beanie",
-                                            "description":  "Useful for cold morning and evening ride windows."
-                                        },
-                                        {
-                                            "name":  "Sunscreen SPF 50+ and lip balm",
-                                            "description":  "High UV exposure in dry, cold air."
-                                        }
-                                    ]
-                      },
-    "seo":  {
-                "metaTitle":  "Ladakh 8N/9D Overland Expedition | Peakcore India",
-                "metaDescription":  "A complete Ladakh circuit covering Leh, Nubra, Pangong, Hanle, and Tso Moriri with stays, support, permits, and curated day-wise itinerary."
-            },
-    "updatedAt":  "2026-06-21T00:36:26.8875901Z"
+  "schemaVersion": 1,
+  "type": "trip",
+  "templateId": "expedition",
+  "id": "trip_ladakh_ultimate_8n9d",
+  "slug": "ladakh-ultimate-road-trip",
+  "status": "published",
+  "title": "8N/9D The Ultimate Ladakh Overland Expedition",
+  "subtitle": "Explored by Tempo Traveller and Local Bike Journeys",
+  "duration": {
+    "nights": 8,
+    "days": 9
+  },
+  "location": {
+    "country": "India",
+    "region": "Ladakh",
+    "startCity": "Leh",
+    "endCity": "Leh"
+  },
+  "contact": {
+    "phone": "+91 91205 04505",
+    "email": "peakcoreindia@gmail.com",
+    "website": "https://peakcoreindia.com"
+  },
+  "hero": {
+    "headline": "A complete high-altitude circuit across Nubra, Pangong, Hanle, and Tso Moriri.",
+    "image": "/media/trips/ladakh-ultimate-road-trip/hero-banner.jpg"
+  },
+  "mediaGallery": [
+    "/media/trips/ladakh-ultimate-road-trip/hero-flight.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-diskit.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-shanti-stupa.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-leh-palace.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-khardungla.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-hunder-camel.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-pangong-reflection.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-hanle-stars.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-tso-moriri.jpg"
+  ],
+  "highlights": [
+    "Leh acclimatization and cultural walk",
+    "Khardung La mountain pass crossing",
+    "Nubra Valley and Hunder Sand Dunes",
+    "Pangong Lake shoreline stay",
+    "Hanle night sky experience",
+    "Tso Moriri wetland sanctuary",
+    "Rezang La War Memorial",
+    "Chumathang hot springs"
+  ],
+  "itineraryDays": [
+    {
+      "day": 1,
+      "title": "Arrival and Unwinding (Pure Leisure)",
+      "summary": "Arrival in Leh and complete rest for acclimatization at high altitude.",
+      "distanceKm": 0,
+      "driveTime": "",
+      "media": [
+        {
+          "src": "/media/trips/ladakh-ultimate-road-trip/hero-flight.jpg",
+          "alt": "Leh valley welcome view"
+        }
+      ],
+      "activities": [
+        "Rest completely at hotel to adapt to approximately 11,500 ft elevation.",
+        "Stay well hydrated with water, warm fluids, and ginger tea.",
+        "Early dinner and overnight rest."
+      ],
+      "stops": []
+    },
+    {
+      "day": 2,
+      "title": "Gentle Exploration and Acclimatization in Leh",
+      "summary": "Light local exploration before the deeper mountain route.",
+      "distanceKm": 0,
+      "driveTime": "",
+      "media": [
+        {
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-shanti-stupa.jpg",
+          "alt": "Shanti Stupa Leh"
+        }
+      ],
+      "activities": [
+        "Visit Shanti Stupa for panoramic valley views.",
+        "Explore historic Leh Palace.",
+        "Walk local market lanes and cafes in Leh."
+      ],
+      "stops": [
+        {
+          "name": "Shanti Stupa",
+          "description": "Sunset viewpoint over Leh valley.",
+          "media": [
+            {
+              "src": "/media/trips/ladakh-ultimate-road-trip/gallery-shanti-stupa.jpg",
+              "alt": "Shanti Stupa panoramic view"
+            }
+          ]
+        },
+        {
+          "name": "Leh Palace",
+          "description": "Historic architecture and old-town vantage.",
+          "media": []
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Leh to Nubra Valley",
+      "summary": "The adventure begins with a high pass crossing and descent into Nubra.",
+      "distanceKm": 125,
+      "driveTime": "5-6 hours",
+      "media": [
+        {
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-khardungla.jpg",
+          "alt": "Road to Nubra via Khardung La"
+        }
+      ],
+      "activities": [
+        "Cross Khardung La and stop briefly for photos.",
+        "Visit Diskit Gompa.",
+        "Explore Hunder Sand Dunes with optional Bactrian camel ride."
+      ],
+      "stops": [
+        {
+          "name": "Khardung La",
+          "description": "Iconic high-altitude pass on the route.",
+          "media": [
+            {
+              "src": "/media/trips/ladakh-ultimate-road-trip/gallery-khardungla.jpg",
+              "alt": "Khardung La milestone point"
+            }
+          ]
+        },
+        {
+          "name": "Diskit Gompa",
+          "description": "Cliffside monastery overlooking the valley.",
+          "media": []
+        },
+        {
+          "name": "Hunder Sand Dunes",
+          "description": "Desert-like dunes and optional camel ride experience.",
+          "media": []
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Deep Exploration of Nubra Valley",
+      "summary": "A full day for border region culture and hidden valley landscapes.",
+      "distanceKm": 0,
+      "driveTime": "Flexible local exploration",
+      "media": [
+        {
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-hunder-camel.jpg",
+          "alt": "Nubra valley landscape"
+        }
+      ],
+      "activities": [
+        "Excursion to Turtuk Village depending on local conditions.",
+        "Explore valley streams, villages, and local cafes."
+      ],
+      "stops": [
+        {
+          "name": "Turtuk Village",
+          "description": "Border village with Balti cultural heritage.",
+          "media": [
+            {
+              "src": "/media/trips/ladakh-ultimate-road-trip/gallery-diskit.jpg",
+              "alt": "Turtuk village view"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "Nubra Valley to Pangong Lake",
+      "summary": "Transition from valley terrain to the dramatic shores of Pangong Tso.",
+      "distanceKm": 160,
+      "driveTime": "6-7 hours",
+      "media": [
+        {
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-pangong-reflection.jpg",
+          "alt": "Pangong Lake shoreline"
+        }
+      ],
+      "activities": [
+        "Drive along rugged Shyok river terrain.",
+        "Arrive at Pangong and observe changing blue tones across the lake.",
+        "Lakeside evening suited for photography and stargazing."
+      ],
+      "stops": [
+        {
+          "name": "Shyok Basin Route",
+          "description": "One of the most scenic drives on the circuit.",
+          "media": []
+        },
+        {
+          "name": "Pangong Tso",
+          "description": "Iconic high-altitude lake with vivid color shifts.",
+          "media": []
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "Pangong Lake to Hanle via Rezang La and Chushul",
+      "summary": "Remote Changthang traversal through sensitive border landscapes.",
+      "distanceKm": 180,
+      "driveTime": "7-8 hours",
+      "media": [
+        {
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-hanle-stars.jpg",
+          "alt": "High-altitude road toward Hanle"
+        }
+      ],
+      "activities": [
+        "Visit Rezang La War Memorial.",
+        "Cross Chushul plains and watch for local wildlife.",
+        "Reach Hanle for clear night sky observation."
+      ],
+      "stops": [
+        {
+          "name": "Rezang La War Memorial",
+          "description": "Tribute site for soldiers of the 1962 conflict.",
+          "media": []
+        },
+        {
+          "name": "Chushul Plains",
+          "description": "Open high-altitude plains with chances of spotting kiangs.",
+          "media": []
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Hanle to Tso Moriri",
+      "summary": "From one remote basin to another through wide mountain terrain.",
+      "distanceKm": 160,
+      "driveTime": "6-7 hours",
+      "media": [
+        {
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-tso-moriri.jpg",
+          "alt": "Tso Moriri lake approach"
+        }
+      ],
+      "activities": [
+        "Ride through broad high passes and changing geology.",
+        "Reach Tso Moriri lake and explore Korzok village."
+      ],
+      "stops": [
+        {
+          "name": "Tso Moriri",
+          "description": "Protected wetland and less-crowded high-altitude lake.",
+          "media": []
+        },
+        {
+          "name": "Korzok Village",
+          "description": "Historic settlement beside Tso Moriri.",
+          "media": []
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "title": "Tso Moriri to Leh via Chumathang",
+      "summary": "Final long return ride following the Indus corridor back to Leh.",
+      "distanceKm": 220,
+      "driveTime": "7-8 hours",
+      "media": [
+        {
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-leh-palace.jpg",
+          "alt": "Road from Tso Moriri toward Leh"
+        }
+      ],
+      "activities": [
+        "Break at Chumathang hot springs.",
+        "Complete full route loop and return to Leh."
+      ],
+      "stops": [
+        {
+          "name": "Chumathang Hot Springs",
+          "description": "Natural sulfur springs by the riverbanks.",
+          "media": []
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "title": "Departure from Leh",
+      "summary": "Check-out and airport transfer for onward journey.",
+      "distanceKm": 0,
+      "driveTime": "",
+      "media": [
+        {
+          "src": "/media/trips/ladakh-ultimate-road-trip/hero-banner.jpg",
+          "alt": "Departure day in Leh"
+        }
+      ],
+      "activities": [
+        "Breakfast at hotel.",
+        "Airport drop and trip conclusion."
+      ],
+      "stops": []
+    }
+  ],
+  "staySummary": [
+    {
+      "place": "Leh",
+      "nights": 3,
+      "days": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "place": "Nubra Valley",
+      "nights": 2,
+      "days": [
+        3,
+        4
+      ]
+    },
+    {
+      "place": "Pangong Lake",
+      "nights": 1,
+      "days": [
+        5
+      ]
+    },
+    {
+      "place": "Hanle",
+      "nights": 1,
+      "days": [
+        6
+      ]
+    },
+    {
+      "place": "Tso Moriri",
+      "nights": 1,
+      "days": [
+        7
+      ]
+    }
+  ],
+  "inclusions": {
+    "mode": "append",
+    "items": [
+      {
+        "name": "Airport Transfers",
+        "description": "Pickup and drop at Leh airport."
+      },
+      {
+        "name": "Accommodation with Meals",
+        "description": "Stays with daily breakfast and dinner."
+      },
+      {
+        "name": "Bike Rental and Support",
+        "description": "Standard bike rental on designated days, plus backup vehicle and mechanic."
+      },
+      {
+        "name": "Permits and Fees",
+        "description": "Inner Line Permits and required environmental fees."
+      },
+      {
+        "name": "Altitude Safety Backup",
+        "description": "Standard oxygen cylinders in backup vehicle."
+      }
+    ]
+  },
+  "exclusions": {
+    "mode": "append",
+    "items": [
+      {
+        "name": "Flights",
+        "description": "Airfare to and from Leh."
+      },
+      {
+        "name": "Lunches and Snacks",
+        "description": "Mid-day meals and personal cafe expenses."
+      },
+      {
+        "name": "Bike Fuel",
+        "description": "Fuel costs are paid by travelers."
+      },
+      {
+        "name": "Optional Activities and Entry Tickets",
+        "description": "Camel rides, monastery entries, and optional experiences."
+      },
+      {
+        "name": "Insurance",
+        "description": "Personal travel and medical insurance."
+      }
+    ]
+  },
+  "pricing": {
+    "currency": "INR",
+    "packages": [
+      {
+        "name": "Tempo Traveller Group Tour",
+        "pricePerPerson": 30000,
+        "description": "Shared, high-energy group format."
+      },
+      {
+        "name": "Private SUV (Innova) Tour",
+        "pricePerPerson": 35000,
+        "description": "Comfort-led option for families or friends."
+      },
+      {
+        "name": "Self-Ride Bike Tour",
+        "pricePerPerson": 38000,
+        "description": "Bike-focused format (base configuration 5N/6D)."
+      }
+    ],
+    "bookingTokenPerPerson": 10000,
+    "gstPercent": 5
+  },
+  "addOns": [
+    {
+      "name": "Double-sharing room upgrade",
+      "price": 2000,
+      "currency": "INR",
+      "unit": "per_person"
+    },
+    {
+      "name": "Royal Enfield Himalayan 450 upgrade",
+      "price": 1000,
+      "currency": "INR",
+      "unit": "per_day"
+    }
+  ],
+  "securityDeposit": {
+    "amount": 5000,
+    "currency": "INR",
+    "description": "Refundable bike security deposit; physical damages are chargeable."
+  },
+  "bookingProcess": [
+    "Select departure date and rider or passenger configuration.",
+    "Pay booking token of INR 10,000 per person.",
+    "Submit Government ID and valid driving license (for riders).",
+    "Clear remaining balance at least 15 days before departure."
+  ],
+  "cancellationPolicy": [
+    {
+      "window": "15+ days before departure",
+      "refund": "90% cash refund or 100% credit note"
+    },
+    {
+      "window": "7-15 days before departure",
+      "refund": "50% cash refund or 60% credit note"
+    },
+    {
+      "window": "Less than 7 days before departure",
+      "refund": "No refund"
+    }
+  ],
+  "quickNotes": {
+    "mode": "append",
+    "items": [
+      "Recommended age bracket for group departures is 16 to 42; private customization can be offered outside this range.",
+      "Remote segments may have limited hospital access; emergency response support is logistical."
+    ]
+  },
+  "thingsToCarry": {
+    "mode": "append",
+    "items": [
+      {
+        "name": "Backpack or duffel (50-60L)",
+        "description": "Soft luggage is preferred over hard suitcases."
+      },
+      {
+        "name": "Waterproof gloves and woolen beanie",
+        "description": "Useful for cold morning and evening ride windows."
+      },
+      {
+        "name": "Sunscreen SPF 50+ and lip balm",
+        "description": "High UV exposure in dry, cold air."
+      }
+    ]
+  },
+  "seo": {
+    "metaTitle": "Ladakh 8N/9D Overland Expedition | Peakcore India",
+    "metaDescription": "A complete Ladakh circuit covering Leh, Nubra, Pangong, Hanle, and Tso Moriri with stays, support, permits, and curated day-wise itinerary."
+  },
+  "updatedAt": "2026-06-21T00:36:26.8875901Z"
 }

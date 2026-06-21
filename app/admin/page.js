@@ -68,13 +68,41 @@ function Dashboard({ trips, message }) {
 
       <div className="panel">
         <h2>Existing Trips</h2>
-        <ul>
+        <div className="trip-admin-list">
           {trips.map((trip) => (
-            <li key={trip.slug}>
-              <a href={`/trips/${trip.slug}`}>{trip.title}</a> ({trip.slug})
-            </li>
+            <article key={trip.slug} className="trip-admin-item">
+              <div className="trip-admin-info">
+                <h3>{trip.title}</h3>
+                <p className="muted">{trip.slug}</p>
+              </div>
+              <div className="trip-admin-actions">
+                <a href={`/trips/${trip.slug}`} className="button">
+                  View
+                </a>
+                <a href={`/api/admin/trips/${trip.slug}/export`} className="button button-secondary">
+                  Export JSON
+                </a>
+                <form
+                  action={`/api/admin/trips/${trip.slug}/replace`}
+                  method="post"
+                  encType="multipart/form-data"
+                  className="inline-form replace-form"
+                >
+                  <label>
+                    Replace JSON
+                    <input type="file" name="jsonFile" required accept=".json,application/json" />
+                  </label>
+                  <button type="submit">Replace</button>
+                </form>
+                <form action={`/api/admin/trips/${trip.slug}/delete`} method="post" className="inline-form">
+                  <button type="submit" className="button-danger">
+                    Delete
+                  </button>
+                </form>
+              </div>
+            </article>
           ))}
-        </ul>
+        </div>
       </div>
     </section>
   );

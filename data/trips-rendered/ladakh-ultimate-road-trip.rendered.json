@@ -1,30 +1,4 @@
 {
-  "schemaVersion": 1,
-  "type": "trip.rendered",
-  "id": "trip_ladakh_ultimate_8n9d",
-  "slug": "ladakh-ultimate-road-trip",
-  "templateId": "expedition",
-  "status": "published",
-  "title": "8N/9D The Ultimate Ladakh Overland Expedition",
-  "subtitle": "Explored by Tempo Traveller and Local Bike Journeys",
-  "duration": {
-    "nights": 8,
-    "days": 9
-  },
-  "hero": {
-    "headline": "A complete high-altitude circuit across Nubra, Pangong, Hanle, and Tso Moriri.",
-    "image": "/media/trips/ladakh-ultimate-road-trip/hero.jpg"
-  },
-  "highlights": [
-    "Leh acclimatization and cultural walk",
-    "Khardung La mountain pass crossing",
-    "Nubra Valley and Hunder Sand Dunes",
-    "Pangong Lake shoreline stay",
-    "Hanle night sky experience",
-    "Tso Moriri wetland sanctuary",
-    "Rezang La War Memorial",
-    "Chumathang hot springs"
-  ],
   "quickNotes": [
     "Mountain weather and road conditions in Ladakh are unpredictable; route changes may happen for safety.",
     "High-altitude acclimatization in Leh is mandatory for a safer journey.",
@@ -140,28 +114,54 @@
       "description": "Personal travel and medical insurance."
     }
   ],
-  "pricing": {
-    "currency": "INR",
-    "packages": [
-      {
-        "name": "Tempo Traveller Group Tour",
-        "pricePerPerson": 30000,
-        "description": "Shared, high-energy group format."
-      },
-      {
-        "name": "Private SUV (Innova) Tour",
-        "pricePerPerson": 35000,
-        "description": "Comfort-led option for families or friends."
-      },
-      {
-        "name": "Self-Ride Bike Tour",
-        "pricePerPerson": 38000,
-        "description": "Bike-focused format (base configuration 5N/6D)."
-      }
-    ],
-    "bookingTokenPerPerson": 10000,
-    "gstPercent": 5
+  "schemaVersion": 1,
+  "type": "trip.rendered",
+  "templateId": "expedition",
+  "id": "trip_ladakh_ultimate_8n9d",
+  "slug": "ladakh-ultimate-road-trip",
+  "status": "published",
+  "title": "8N/9D The Ultimate Ladakh Overland Expedition",
+  "subtitle": "Explored by Tempo Traveller and Local Bike Journeys",
+  "duration": {
+    "nights": 8,
+    "days": 9
   },
+  "location": {
+    "country": "India",
+    "region": "Ladakh",
+    "startCity": "Leh",
+    "endCity": "Leh"
+  },
+  "contact": {
+    "phone": "+91 91205 04505",
+    "email": "peakcoreindia@gmail.com",
+    "website": "https://peakcoreindia.com"
+  },
+  "hero": {
+    "headline": "A complete high-altitude circuit across Nubra, Pangong, Hanle, and Tso Moriri.",
+    "image": "/media/trips/ladakh-ultimate-road-trip/hero-banner.jpg"
+  },
+  "mediaGallery": [
+    "/media/trips/ladakh-ultimate-road-trip/hero-flight.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-diskit.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-shanti-stupa.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-leh-palace.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-khardungla.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-hunder-camel.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-pangong-reflection.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-hanle-stars.jpg",
+    "/media/trips/ladakh-ultimate-road-trip/gallery-tso-moriri.jpg"
+  ],
+  "highlights": [
+    "Leh acclimatization and cultural walk",
+    "Khardung La mountain pass crossing",
+    "Nubra Valley and Hunder Sand Dunes",
+    "Pangong Lake shoreline stay",
+    "Hanle night sky experience",
+    "Tso Moriri wetland sanctuary",
+    "Rezang La War Memorial",
+    "Chumathang hot springs"
+  ],
   "itineraryDays": [
     {
       "day": 1,
@@ -171,7 +171,7 @@
       "driveTime": "",
       "media": [
         {
-          "src": "/media/trips/ladakh-ultimate-road-trip/day-01-cover.jpg",
+          "src": "/media/trips/ladakh-ultimate-road-trip/hero-flight.jpg",
           "alt": "Leh valley welcome view"
         }
       ],
@@ -190,7 +190,7 @@
       "driveTime": "",
       "media": [
         {
-          "src": "/media/trips/ladakh-ultimate-road-trip/day-02-cover.jpg",
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-shanti-stupa.jpg",
           "alt": "Shanti Stupa Leh"
         }
       ],
@@ -205,7 +205,7 @@
           "description": "Sunset viewpoint over Leh valley.",
           "media": [
             {
-              "src": "/media/trips/ladakh-ultimate-road-trip/day-02-stop-shanti-stupa.jpg",
+              "src": "/media/trips/ladakh-ultimate-road-trip/gallery-shanti-stupa.jpg",
               "alt": "Shanti Stupa panoramic view"
             }
           ]
@@ -225,7 +225,7 @@
       "driveTime": "5-6 hours",
       "media": [
         {
-          "src": "/media/trips/ladakh-ultimate-road-trip/day-03-cover.jpg",
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-khardungla.jpg",
           "alt": "Road to Nubra via Khardung La"
         }
       ],
@@ -240,7 +240,7 @@
           "description": "Iconic high-altitude pass on the route.",
           "media": [
             {
-              "src": "/media/trips/ladakh-ultimate-road-trip/day-03-stop-khardung-la.jpg",
+              "src": "/media/trips/ladakh-ultimate-road-trip/gallery-khardungla.jpg",
               "alt": "Khardung La milestone point"
             }
           ]
@@ -265,7 +265,7 @@
       "driveTime": "Flexible local exploration",
       "media": [
         {
-          "src": "/media/trips/ladakh-ultimate-road-trip/day-04-cover.jpg",
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-hunder-camel.jpg",
           "alt": "Nubra valley landscape"
         }
       ],
@@ -279,7 +279,7 @@
           "description": "Border village with Balti cultural heritage.",
           "media": [
             {
-              "src": "/media/trips/ladakh-ultimate-road-trip/day-04-stop-turtuk.jpg",
+              "src": "/media/trips/ladakh-ultimate-road-trip/gallery-diskit.jpg",
               "alt": "Turtuk village view"
             }
           ]
@@ -294,7 +294,7 @@
       "driveTime": "6-7 hours",
       "media": [
         {
-          "src": "/media/trips/ladakh-ultimate-road-trip/day-05-cover.jpg",
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-pangong-reflection.jpg",
           "alt": "Pangong Lake shoreline"
         }
       ],
@@ -324,7 +324,7 @@
       "driveTime": "7-8 hours",
       "media": [
         {
-          "src": "/media/trips/ladakh-ultimate-road-trip/day-06-cover.jpg",
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-hanle-stars.jpg",
           "alt": "High-altitude road toward Hanle"
         }
       ],
@@ -354,7 +354,7 @@
       "driveTime": "6-7 hours",
       "media": [
         {
-          "src": "/media/trips/ladakh-ultimate-road-trip/day-07-cover.jpg",
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-tso-moriri.jpg",
           "alt": "Tso Moriri lake approach"
         }
       ],
@@ -383,7 +383,7 @@
       "driveTime": "7-8 hours",
       "media": [
         {
-          "src": "/media/trips/ladakh-ultimate-road-trip/day-08-cover.jpg",
+          "src": "/media/trips/ladakh-ultimate-road-trip/gallery-leh-palace.jpg",
           "alt": "Road from Tso Moriri toward Leh"
         }
       ],
@@ -407,7 +407,7 @@
       "driveTime": "",
       "media": [
         {
-          "src": "/media/trips/ladakh-ultimate-road-trip/day-09-cover.jpg",
+          "src": "/media/trips/ladakh-ultimate-road-trip/hero-banner.jpg",
           "alt": "Departure day in Leh"
         }
       ],
@@ -418,9 +418,110 @@
       "stops": []
     }
   ],
+  "staySummary": [
+    {
+      "place": "Leh",
+      "nights": 3,
+      "days": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "place": "Nubra Valley",
+      "nights": 2,
+      "days": [
+        3,
+        4
+      ]
+    },
+    {
+      "place": "Pangong Lake",
+      "nights": 1,
+      "days": [
+        5
+      ]
+    },
+    {
+      "place": "Hanle",
+      "nights": 1,
+      "days": [
+        6
+      ]
+    },
+    {
+      "place": "Tso Moriri",
+      "nights": 1,
+      "days": [
+        7
+      ]
+    }
+  ],
+  "pricing": {
+    "currency": "INR",
+    "packages": [
+      {
+        "name": "Tempo Traveller Group Tour",
+        "pricePerPerson": 30000,
+        "description": "Shared, high-energy group format."
+      },
+      {
+        "name": "Private SUV (Innova) Tour",
+        "pricePerPerson": 35000,
+        "description": "Comfort-led option for families or friends."
+      },
+      {
+        "name": "Self-Ride Bike Tour",
+        "pricePerPerson": 38000,
+        "description": "Bike-focused format (base configuration 5N/6D)."
+      }
+    ],
+    "bookingTokenPerPerson": 10000,
+    "gstPercent": 5
+  },
+  "addOns": [
+    {
+      "name": "Double-sharing room upgrade",
+      "price": 2000,
+      "currency": "INR",
+      "unit": "per_person"
+    },
+    {
+      "name": "Royal Enfield Himalayan 450 upgrade",
+      "price": 1000,
+      "currency": "INR",
+      "unit": "per_day"
+    }
+  ],
+  "securityDeposit": {
+    "amount": 5000,
+    "currency": "INR",
+    "description": "Refundable bike security deposit; physical damages are chargeable."
+  },
+  "bookingProcess": [
+    "Select departure date and rider or passenger configuration.",
+    "Pay booking token of INR 10,000 per person.",
+    "Submit Government ID and valid driving license (for riders).",
+    "Clear remaining balance at least 15 days before departure."
+  ],
+  "cancellationPolicy": [
+    {
+      "window": "15+ days before departure",
+      "refund": "90% cash refund or 100% credit note"
+    },
+    {
+      "window": "7-15 days before departure",
+      "refund": "50% cash refund or 60% credit note"
+    },
+    {
+      "window": "Less than 7 days before departure",
+      "refund": "No refund"
+    }
+  ],
   "seo": {
     "metaTitle": "Ladakh 8N/9D Overland Expedition | Peakcore India",
     "metaDescription": "A complete Ladakh circuit covering Leh, Nubra, Pangong, Hanle, and Tso Moriri with stays, support, permits, and curated day-wise itinerary."
   },
-  "updatedAt": "2026-06-21T00:00:00.000Z"
+  "updatedAt": "2026-06-21T00:36:26.8875901Z"
 }

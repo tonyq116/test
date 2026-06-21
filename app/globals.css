@@ -240,11 +240,22 @@ button:hover {
   color: var(--deep);
 }
 
+.button-secondary {
+  background: #f8efe0;
+  border-color: #d8c5a8;
+  color: #6f5329;
+}
+
 .button-ghost {
   background: rgba(255, 255, 255, 0.08);
   border-color: rgba(255, 255, 255, 0.24);
   color: #fffdfa;
   backdrop-filter: blur(12px);
+}
+
+.button-danger {
+  background: #7b211e;
+  color: #fffdfa;
 }
 
 .hero-metrics {
@@ -897,6 +908,62 @@ button:hover {
   box-shadow: var(--shadow);
 }
 
+.trip-admin-list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.trip-admin-item {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(0, 1.8fr);
+  gap: 1rem;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem;
+  background: #fbfaf7;
+}
+
+.trip-admin-info h3 {
+  margin-bottom: 0.3rem;
+}
+
+.trip-admin-info p {
+  margin: 0;
+}
+
+.trip-admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 0.65rem;
+}
+
+.inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.55rem;
+}
+
+.replace-form {
+  padding: 0.55rem;
+  border: 1px solid #ddd3c2;
+  border-radius: var(--radius);
+  background: #fffdfa;
+}
+
+.replace-form label {
+  min-width: 190px;
+  font-size: 0.82rem;
+}
+
+.replace-form input {
+  max-width: 240px;
+  padding: 0.52rem;
+}
+
 form {
   display: grid;
   gap: 0.8rem;
@@ -1036,8 +1103,13 @@ textarea:focus {
   .intro-section,
   .expedition-command,
   .field-manual,
+  .trip-admin-item,
   .columns {
     grid-template-columns: 1fr;
+  }
+
+  .trip-admin-actions {
+    justify-content: flex-start;
   }
 
   .command-image {
